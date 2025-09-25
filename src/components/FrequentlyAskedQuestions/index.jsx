@@ -27,16 +27,14 @@ function FAQ({ title = "Câu hỏi thường gặp", data = [] }) {
                                             ? styles.active
                                             : ""
                                     }`}
+                                    onClick={() => toggleFAQ(index)}
                                 >
                                     <h3
                                         className={`heading3 ${styles.faq__title}`}
                                     >
                                         {`${index + 1}. ${item.question}`}
                                     </h3>
-                                    <div
-                                        className={styles.faq__btn}
-                                        onClick={() => toggleFAQ(index)}
-                                    >
+                                    <div className={styles.faq__btn}>
                                         {activeIndex === index ? (
                                             <CircleMinus size={36} />
                                         ) : (
@@ -46,7 +44,13 @@ function FAQ({ title = "Câu hỏi thường gặp", data = [] }) {
                                 </div>
 
                                 {/* Answer */}
-                                <div className={styles.faq__answer}>
+                                <div
+                                    className={`${styles.faq__answer} ${
+                                        activeIndex === index
+                                            ? styles.faq__answerActive
+                                            : ""
+                                    }`}
+                                >
                                     <p>{item.answer}</p>
                                 </div>
                             </div>

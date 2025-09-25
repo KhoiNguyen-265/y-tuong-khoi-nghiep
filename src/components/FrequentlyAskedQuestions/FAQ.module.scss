@@ -22,6 +22,8 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
+        transition: 0.3s;
+        cursor: pointer;
     }
 
     &__btn {
@@ -29,9 +31,18 @@
     }
 
     &__answer {
-        @extend .faq__question;
+        border: 1px solid #ccc;
         line-height: 1.6;
         border-bottom: none;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease, padding 0.4s ease;
+        padding: 0 20px;
+
+        &Active {
+            max-height: 500px;
+            padding: 15px 20px;
+        }
     }
 
     &__item:last-child &__answer {
