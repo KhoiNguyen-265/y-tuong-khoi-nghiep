@@ -1,0 +1,108 @@
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+$text-color: #fff;
+
+.container {
+    background: url(./images/bg-login-form.jfif) no-repeat center center/cover;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 40px;
+    width: 450px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1.5s ease;
+}
+
+.login h2 {
+    font-size: 3.2rem;
+    color: $text-color;
+    margin-bottom: 20px;
+}
+
+.inputBox {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.inputBox label {
+    color: $text-color;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.inputBox input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    color: $text-color;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.inputBox input:focus {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 10px var(--primary-color);
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(
+        135deg,
+        var(--primary-color),
+        var(--second-color)
+    );
+    background-size: 200%;
+    color: $text-color;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-position 0.5s, transform 0.3s;
+
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+
+.actionMore {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    color: $text-color;
+    gap: 5px;
+}
+
+.signup {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.error {
+    color: red;
+    margin-bottom: 10px;
+    text-align: left;
+}

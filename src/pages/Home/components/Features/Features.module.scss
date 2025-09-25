@@ -1,0 +1,28 @@
+.features {
+    padding: 25px 0;
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin-top: 50px;
+    }
+
+    &__item {
+        padding: 20px;
+    }
+
+    &__icon {
+        margin-bottom: 20px;
+        svg {
+            height: 60px;
+            width: 60px;
+            color: var(--primary-color);
+        }
+    }
+
+    &__desc {
+        margin-top: 20px;
+        font-size: 1.4rem;
+        line-height: 1.6;
+    }
+}

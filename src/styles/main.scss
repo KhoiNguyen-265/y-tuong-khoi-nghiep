@@ -1,0 +1,64 @@
+@use "./reset.scss";
+
+:root {
+    --primary-color: #21d375;
+    --second-color: #08a045;
+    --text-color: #383838;
+}
+
+*,
+::before,
+::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Poppins", sans-serif;
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+    font-size: inherit;
+}
+
+.container {
+    width: 1170px;
+    max-width: calc(100% - 48px);
+    margin: 0 auto;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #21d375;
+}
+
+.heading2 {
+    color: var(--text-color);
+    font-weight: 700;
+    font-size: 3.2rem;
+}
+
+.heading3 {
+    color: var(--text-color);
+    font-size: 2.1rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.heading4 {
+    color: var(--text-color);
+    font-size: 1.6rem;
+    font-weight: 600;
+    line-height: 1.4;
+}

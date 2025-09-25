@@ -1,0 +1,34 @@
+.action {
+    padding: 50px 0;
+    background-color: var(--second-color);
+    color: #fff;
+
+    &__heading {
+        font-size: 3.2rem;
+        font-weight: 700;
+    }
+
+    &__desc {
+        margin-top: 20px;
+        max-width: 560px;
+        line-height: 1.4;
+    }
+
+    &__btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 20px 40px;
+        font-size: 1.8rem;
+        font-weight: 500;
+        color: var(--second-color);
+        outline: none;
+        background: #fff;
+        border: none;
+        border-radius: 999px;
+        cursor: pointer;
+
+        &:hover {
+            opacity: 0.9;
+        }
+    }
+}

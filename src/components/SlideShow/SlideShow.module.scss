@@ -1,0 +1,36 @@
+.slider {
+    padding-bottom: 50px;
+}
+
+.slideshow {
+    width: 100%;
+
+    &__img {
+        width: 100%;
+        height: 85vh;
+        object-fit: cover;
+    }
+}
+
+.btn {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    transform: translateY(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+.prev {
+    left: 0;
+}
+
+.next {
+    right: 0;
+}

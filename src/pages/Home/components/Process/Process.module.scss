@@ -1,0 +1,30 @@
+.process {
+    padding: 25px 0 50px;
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 50px;
+    }
+
+    &__icon {
+        svg {
+            color: var(--primary-color);
+        }
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 20px;
+    }
+
+    &__desc {
+        margin-top: 10px;
+        line-height: 1.6;
+    }
+}

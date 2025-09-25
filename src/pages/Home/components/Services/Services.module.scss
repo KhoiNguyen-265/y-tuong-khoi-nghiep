@@ -1,0 +1,58 @@
+.mySwiper {
+    padding-bottom: 40px;
+}
+
+.services {
+    padding: 50px 0 25px;
+
+    &__list {
+        margin-top: 50px;
+        text-align: center;
+    }
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 300px;
+        padding: 30px 20px;
+        border: 1px solid #ccc;
+        border-radius: 20px;
+    }
+
+    &__icon {
+        display: inline-block;
+        margin-bottom: 20px;
+        svg {
+            width: 60px;
+            height: 60px;
+            color: var(--text-color);
+            transition: color 0.3s;
+
+            &:hover {
+                color: var(--primary-color);
+            }
+        }
+    }
+
+    &__desc {
+        margin-top: 20px;
+        line-height: 1.3;
+    }
+
+    &__more {
+        margin-top: 20px;
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    &__link {
+        color: var(--text-color);
+        text-decoration: underline;
+        transition: color 0.3s;
+
+        &:hover {
+            color: var(--second-color);
+        }
+    }
+}
